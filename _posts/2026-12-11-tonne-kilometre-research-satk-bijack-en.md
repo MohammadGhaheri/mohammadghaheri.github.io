@@ -21,6 +21,8 @@ In 2018, one question kept coming up in our tonne-kilometre working group: **How
 
 At Barvan we advised Iran’s nationwide truckers’ association, then based in Isfahan, and worked with the Road Maintenance and Transportation Organization on this effort. Mohammadreza Shams, Saber Fazel and I presented a study on the proposed tonne-kilometre system, its challenges, and its future. [Asanbaar’s November 1, 2018 report](https://asanbaar.blogfa.com/post/149) names all three of us and describes the study as the result of 20 meetings of a working group convened by the road transport authority.
 
+**Mohammadreza Shams led the data science work** for the study. As **Barvan’s co-founder and CTO**, I had primary responsibility for the technical work and for putting SATK into operation. **Saber Fazel was Barvan’s CEO**.
+
 A tonne-kilometre measures freight activity: moving 20 tonnes for 300 kilometres amounts to 6,000 tonne-kilometres. That unit alone does not tell you what a trip costs. Vehicle type, cargo, route and the chance of a return load all matter. The first report illustrates this with flatbed freight out of Bandar Abbas, where different types of cargo were associated with different rates.
 
 [The second report, published November 2](https://asanbaar.blogfa.com/post/150), covers operating costs, loaded versus empty mileage, and an example of estimating rates with regression. The chart used a limited dataset. What made the example useful was the question it raised: should we expect a rate to rise in a straight line with distance? That is something to test against data, not assume across every route.
